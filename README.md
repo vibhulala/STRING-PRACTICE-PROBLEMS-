@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [0682-baseball-game](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Sorting
 |  |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Heap (Priority Queue)
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
