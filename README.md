@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0812-largest-triangle-area) |
 | [0832-flipping-an-image](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0832-flipping-an-image) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0918-maximum-sum-circular-subarray) |
+| [0962-maximum-width-ramp](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0962-maximum-width-ramp) |
 | [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0917-reverse-only-letters) |
+| [0962-maximum-width-ramp](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0962-maximum-width-ramp) |
 | [2000-reverse-prefix-of-word](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0682-baseball-game) |
+| [0962-maximum-width-ramp](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0962-maximum-width-ramp) |
 | [1544-make-the-string-great](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2000-reverse-prefix-of-word) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0962-maximum-width-ramp](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0962-maximum-width-ramp) |
 | [2487-remove-nodes-from-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2487-remove-nodes-from-linked-list) |
 ## Tree
 |  |
