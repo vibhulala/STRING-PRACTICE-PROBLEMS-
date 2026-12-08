@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0804-unique-morse-code-words) |
 | [0832-flipping-an-image](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0832-flipping-an-image) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0918-maximum-sum-circular-subarray) |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Sorting
 |  |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Heap (Priority Queue)
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0367-valid-perfect-square) |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1360-number-of-days-between-two-dates](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1360-number-of-days-between-two-dates) |
@@ -315,4 +319,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
