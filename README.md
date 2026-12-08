@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0771-jewels-and-stones) |
 | [0804-unique-morse-code-words](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0804-unique-morse-code-words) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Heap (Priority Queue)
 |  |
@@ -313,15 +316,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0561-array-partition](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0976-largest-perimeter-triangle) |
+| [1122-relative-sort-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1122-relative-sort-array) |
 ## Polygons
 |  |
 | ------- |
