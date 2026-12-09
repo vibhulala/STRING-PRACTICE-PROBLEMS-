@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0225-implement-stack-using-queues) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0918-maximum-sum-circular-subarray) |
+| [0933-number-of-recent-calls](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0225-implement-stack-using-queues) |
 | [0707-design-linked-list](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0707-design-linked-list) |
+| [0933-number-of-recent-calls](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0933-number-of-recent-calls) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
@@ -341,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0812-largest-triangle-area) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
