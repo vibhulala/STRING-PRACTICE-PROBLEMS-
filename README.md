@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2073-time-needed-to-buy-tickets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2678-number-of-senior-citizens](https://github.com/vibhulala/2d-array-practice-problems/tree/master/2678-number-of-senior-citizens) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0832-flipping-an-image) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2073-time-needed-to-buy-tickets) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Binary Search
 |  |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0225-implement-stack-using-queues) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vibhulala/2d-array-practice-problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/0933-number-of-recent-calls) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vibhulala/STRING-PRACTICE-PROBLEMS-/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Queue
 |  |
 | ------- |
